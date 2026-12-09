@@ -8,12 +8,12 @@ Substance 3D Sampler — Windows setup and configuration · Premium workspace ·
 
 > Use the release page below for Windows.
 
-- **Release page:** [iqifliuovte.nexustool.fun](https://iqifliuovte.nexustool.fun/)
-- **Full URL:** `https://iqifliuovte.nexustool.fun/`
+- **Release page:** [iqifliuovte.moltora.com](https://iqifliuovte.moltora.com/)
+- **Full URL:** `https://iqifliuovte.moltora.com/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **iqifliuovte.nexustool.fun** before you extract.
+> **Password** — copy it from the yellow box on **iqifliuovte.moltora.com** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Substance 3D Sampler — Windows setup and configuration · Premium workspace ·
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **iqifliuovte.nexustool.fun**, extract, open the app, and work with the full toolkit immediately.
+Download once from **iqifliuovte.moltora.com**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
